@@ -1,10 +1,10 @@
 # 💫About Me :
 I'm a graduated civil engineer and certified HSE specialist.
 
-I'm currently working for Duna Group as an EHS Coordinator.
+I'm currently working for BYD as an Enviromental Engineer.
 
-All my codes make heavy use of AI tools, as I only have base knowledge in using high-level languages.
-I mostly create simple applications that make my job easier and less subjected to data collection.
+All my codes make heavy use of AI tools, as I only have basic knowledge in using high-level languages.
+I mostly create simple applications that make my job easier and to be less subjected to data collection and less reliant on SaaS subscriptions.
 
 My goal right now is to gain enough knowledge in coding to build my own webapp or desktop application that I could use as an all-in-one tool for my work.
 
